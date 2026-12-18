@@ -11,7 +11,7 @@ wheels = [
 ]
 
 [[package]]
-name = "cairn-perception-object-detection-example"
+name = "composable-ai-perception-object-detection"
 version = "0.0.0"
 source = { virtual = "." }
 dependencies = [

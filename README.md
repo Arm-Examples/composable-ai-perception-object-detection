@@ -1,4 +1,4 @@
-# Cairn: Perception Object Detection Example
+# Composable AI Perception Object Detection
 
 This example shows the [Composable AI Runtimes](https://github.com/arm/composable-ai-runtimes)
 Perception Stack in action, running inference models on a camera. Powered by the [Open Perception Kit](https://github.com/arm/open-perception-kit/).

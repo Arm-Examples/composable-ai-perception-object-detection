@@ -1,5 +1,5 @@
 [project]
-name = "cairn-perception-object-detection-example"
+name = "composable-ai-perception-object-detection"
 version = "0.0.0"
 requires-python = ">=3.13.17,<3.14"
 dependencies = ["arm-cairn==0.0.2"]
