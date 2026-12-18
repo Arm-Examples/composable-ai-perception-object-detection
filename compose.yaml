@@ -1,3 +1,5 @@
+name: composable-ai-perception-object-detection
+
 services:
   messaging-service:
     platform: linux/arm64
@@ -60,7 +62,7 @@ volumes:
   pipewire-runtime:
 
 x-topo:
-  name: Cairn Perception Object Detection example
+  name: Composable AI Perception Object Detection
   type: application
   description: Runs a Cairn camera-to-inference workflow and prints object detections.
   deployment_success_message: "View live logs: \ntopo logs --target ${TOPO_TARGET} --follow perception-example"
